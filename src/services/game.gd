@@ -12,6 +12,11 @@ var content := ContentDB.new()
 var saves := SaveSystem.new()
 var career: RefCounted = null
 var current_slot := -1
+## Set before opening the race screen: {career, track_id, laps, seed}.
+var pending_race := {}
+
+const TEST_TRACK := "valmora_park"
+const TEST_LAPS := 20
 
 
 func _ready() -> void:
@@ -43,6 +48,18 @@ func load_career(slot: int) -> bool:
 	current_slot = slot
 	career_changed.emit()
 	return true
+
+
+## Starts a one-off test race with the whole grid. Nothing is saved.
+func start_test_race() -> void:
+	var seed_value := int(Time.get_unix_time_from_system()) ^ randi()
+	pending_race = {
+		"career": CareerFactory.create(content, {"seed": seed_value}),
+		"track_id": TEST_TRACK,
+		"laps": TEST_LAPS,
+		"seed": seed_value,
+	}
+	get_tree().change_scene_to_file("res://scenes/race_view.tscn")
 
 
 ## Called after every race and whenever the player taps Save.

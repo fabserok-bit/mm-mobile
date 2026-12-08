@@ -32,10 +32,11 @@ func _ready() -> void:
 func _show_menu() -> void:
 	_clear()
 	_title("Racing Boss")
-	_text("Milestone 1 build. Content loaded: %d teams, %d drivers, %d tracks." % [
+	_text("Early test build. Content loaded: %d teams, %d drivers, %d tracks." % [
 		Game.content.count("teams"), Game.content.count("drivers"), Game.content.count("tracks")])
 	if not Game.content.is_valid():
 		_text("Content problems: " + "; ".join(PackedStringArray(Game.content.errors)), Color("#FF8A65"))
+	_button("Test race (watch one race)", Game.start_test_race)
 	_button("New career", Game.new_career.bind("standard"))
 	for info in Game.saves.list_slots():
 		if info.is_empty():

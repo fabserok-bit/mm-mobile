@@ -313,7 +313,7 @@ func _wants_pit(car: Dictionary, laps_left: int) -> bool:
 		return false
 	if car["pit_request"] != "":
 		return true
-	var must_change := int(rules.get("mandatory_dry_compounds", 1)) > car["compounds_used"].size()
+	var must_change: bool = int(rules.get("mandatory_dry_compounds", 1)) > car["compounds_used"].size()
 	if must_change and laps_left <= 2:
 		return true
 	if float(car["tyre_life"]) < float(car["pit_threshold"]):
@@ -344,13 +344,13 @@ func _pit(car: Dictionary, laps_left: int) -> void:
 ## The engineer picks the quickest tyre that lasts to the end, or the
 ## longest-lasting one if none does. A better engineer judges wear better.
 func _choose_compound(car: Dictionary, laps_left: int) -> String:
-	var must_change := int(rules.get("mandatory_dry_compounds", 1)) > car["compounds_used"].size()
+	var must_change: bool = int(rules.get("mandatory_dry_compounds", 1)) > car["compounds_used"].size()
 	var error := (100.0 - float(car["engineer"])) / 100.0 * 0.3
 	var best := ""
 	for name in COMPOUND_ORDER:
 		if must_change and car["compounds_used"].has(name):
 			continue
-		var per_lap := _wear_per_lap(car, name) * (1.0 + _rng.range_float(-error, error))
+		var per_lap: float = _wear_per_lap(car, name) * (1.0 + _rng.range_float(-error, error))
 		var lasts := (1.0 - float(car["pit_threshold"])) / maxf(per_lap, 0.001)
 		if lasts >= laps_left:
 			return name
