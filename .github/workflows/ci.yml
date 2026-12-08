@@ -29,6 +29,12 @@ jobs:
     container: barichello/godot-ci:4.7.2
     steps:
       - uses: actions/checkout@v4
+      - name: Use the image's export templates and Android settings
+        # GitHub runs containers with HOME=/github/home, but the image keeps them under /root.
+        run: |
+          mkdir -p ~/.local/share/godot/export_templates ~/.config
+          cp -r /root/.config/godot ~/.config/godot
+          cp -r /root/.local/share/godot/export_templates/4.7.2.stable ~/.local/share/godot/export_templates/
       - name: Import project
         run: godot --headless --path . --import || true
       - name: Export debug APK
