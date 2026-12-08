@@ -74,15 +74,23 @@ func test_player_can_call_a_pit_stop() -> void:
 func test_many_races_are_varied_and_fair() -> void:
 	var wins := {}
 	var overtakes := 0
+	var dnfs := 0
+	var stops := 0
 	var races := 30
 	for i in races:
 		var sim := _race(1000 + i)
 		sim.run_to_end()
 		overtakes += sim.overtakes
+		for car in sim.cars:
+			stops += int(car["pit_stops"])
+			if car["status"] == "dnf":
+				dnfs += 1
 		var order := sim.classified_order()
 		var winner_team: String = sim.car_for(order[0])["team_id"]
 		wins[winner_team] = int(wins.get(winner_team, 0)) + 1
-	print("    winners by team over %d races: %s, overtakes per race: %.1f" % [races, str(wins), overtakes / float(races)])
+	print("    winners by team over %d races: %s" % [races, str(wins)])
+	print("    per race: %.1f overtakes, %.1f retirements, %.1f pit stops" % [
+		overtakes / float(races), dnfs / float(races), stops / float(races)])
 	assert_true(overtakes / float(races) >= 3.0, "too few overtakes")
 	var top := int(wins.get("aurelian", 0)) + int(wins.get("strand", 0))
 	assert_true(top > races / 3, "top teams should win most races: %s" % str(wins))

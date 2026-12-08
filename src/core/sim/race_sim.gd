@@ -81,7 +81,7 @@ func setup(career: RefCounted, track_data: Dictionary, options: Dictionary = {})
 			entries.append(_make_car(team, driver, crew, engineer))
 	# Grid: a quick one-lap shoot-out with a little randomness.
 	for car in entries:
-		car["quali"] = car["base_lap"] + _rng.gaussian(0.0, 0.25)
+		car["quali"] = car["base_lap"] + _rng.gaussian(0.0, 0.35)
 	entries.sort_custom(func(a, b): return a["quali"] < b["quali"])
 	for i in entries.size():
 		var car: Dictionary = entries[i]
@@ -217,7 +217,7 @@ func _apply_traffic(car: Dictionary, ahead: Dictionary, wanted: float) -> float:
 	if int(ahead["laps_done"]) < int(car["laps_done"]):
 		car["passing"] = ahead["driver_id"]
 		return wanted
-	var faster := float(car["lap_time"]) < float(ahead["lap_time"])
+	var faster := float(car["lap_time"]) < float(ahead["lap_time"]) - 0.2
 	var zone := _zone_at(wanted)
 	if faster and zone >= 0:
 		var key := "%d:%d:%s" % [int(floor(wanted)), zone, ahead["driver_id"]]
@@ -236,10 +236,10 @@ func _apply_traffic(car: Dictionary, ahead: Dictionary, wanted: float) -> float:
 func _pass_chance(car: Dictionary, ahead: Dictionary) -> float:
 	var delta := float(ahead["lap_time"]) - float(car["lap_time"])
 	var overtaking := float(track.get("traits", {}).get("overtaking", 0.5))
-	var chance := 0.10 + delta * 0.30 + overtaking * 0.25
-	chance += (float(car["aggression"]) - 50.0) / 250.0
-	chance += int(car["failed_attempts"]) * 0.08
-	return clampf(chance, 0.05, 0.9)
+	var chance := 0.02 + delta * 0.18 + overtaking * 0.15
+	chance += (float(car["aggression"]) - 50.0) / 300.0
+	chance += int(car["failed_attempts"]) * 0.06
+	return clampf(chance, 0.03, 0.8)
 
 
 func _zone_at(distance: float) -> int:
@@ -431,6 +431,7 @@ func _make_car(team: RefCounted, driver: RefCounted, crew: int, engineer: int) -
 	var car_score := total / maxf(weight_sum, 0.001)
 	var pace := float(driver.stat("pace"))
 	var base := _base_lap * (1.0 + (75.0 - car_score) / 100.0 * 0.05 + (75.0 - pace) / 100.0 * 0.035)
+	base += _rng.gaussian(0.0, 0.3)  # race-day form: setup, track feel, luck
 	return {
 		"driver_id": driver.id,
 		"team_id": team.id,
