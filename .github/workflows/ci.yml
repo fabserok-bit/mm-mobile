@@ -1,0 +1,43 @@
+name: Tests and Android build
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    container: barichello/godot-ci:4.7.2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import project
+        run: godot --headless --path . --import || true
+      - name: Run unit tests
+        shell: bash
+        run: |
+          set -o pipefail
+          godot --headless --path . -s res://tests/run_tests.gd 2>&1 | tee test-output.txt
+          # A GDScript crash inside a test only prints an error, so treat any as a failure.
+          if grep -E "SCRIPT ERROR|Parse Error|Failed to load script" test-output.txt; then
+            echo "Script errors found"; exit 1
+          fi
+
+  android-apk:
+    needs: tests
+    runs-on: ubuntu-latest
+    container: barichello/godot-ci:4.7.2
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import project
+        run: godot --headless --path . --import || true
+      - name: Export debug APK
+        run: |
+          mkdir -p build
+          godot --headless --path . --export-debug "Android" build/racing-boss-debug.apk
+          ls -la build
+      - uses: actions/upload-artifact@v4
+        with:
+          name: racing-boss-debug-apk
+          path: build/racing-boss-debug.apk
+          if-no-files-found: error

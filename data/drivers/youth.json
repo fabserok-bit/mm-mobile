@@ -1,0 +1,100 @@
+{
+  "drivers": [
+    {
+      "id": "i_lemaire",
+      "first_name": "Ines",
+      "last_name": "Lemaire",
+      "nationality": "FRA",
+      "birth_year": 2010,
+      "stats": {
+        "pace": 57,
+        "consistency": 54,
+        "wet": 52,
+        "tyre_care": 47,
+        "aggression": 48
+      },
+      "potential": 79,
+      "traits": [
+        "quick_learner"
+      ],
+      "morale": 70,
+      "marketability": 25,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": true
+    },
+    {
+      "id": "p_santoro",
+      "first_name": "Pablo",
+      "last_name": "Santoro",
+      "nationality": "ESP",
+      "birth_year": 2011,
+      "stats": {
+        "pace": 53,
+        "consistency": 53,
+        "wet": 55,
+        "tyre_care": 54,
+        "aggression": 48
+      },
+      "potential": 86,
+      "traits": [
+        "quick_learner"
+      ],
+      "morale": 70,
+      "marketability": 25,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": true
+    },
+    {
+      "id": "m_aalto",
+      "first_name": "Mika",
+      "last_name": "Aalto",
+      "nationality": "FIN",
+      "birth_year": 2010,
+      "stats": {
+        "pace": 46,
+        "consistency": 55,
+        "wet": 50,
+        "tyre_care": 52,
+        "aggression": 45
+      },
+      "potential": 80,
+      "traits": [
+        "quick_learner"
+      ],
+      "morale": 70,
+      "marketability": 25,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": true
+    },
+    {
+      "id": "z_fischbach",
+      "first_name": "Zeno",
+      "last_name": "Fischbach",
+      "nationality": "SUI",
+      "birth_year": 2010,
+      "stats": {
+        "pace": 56,
+        "consistency": 50,
+        "wet": 46,
+        "tyre_care": 50,
+        "aggression": 49
+      },
+      "potential": 76,
+      "traits": [
+        "quick_learner"
+      ],
+      "morale": 70,
+      "marketability": 25,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": true
+    }
+  ]
+}

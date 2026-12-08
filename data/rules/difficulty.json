@@ -1,0 +1,29 @@
+{
+  "rules": [
+    {
+      "id": "difficulty",
+      "levels": {
+        "relaxed": {
+          "start_budget_mult": 1.5,
+          "ai_dev_mult": 0.85,
+          "board_patience": 3
+        },
+        "standard": {
+          "start_budget_mult": 1.0,
+          "ai_dev_mult": 1.0,
+          "board_patience": 2
+        },
+        "ruthless": {
+          "start_budget_mult": 0.8,
+          "ai_dev_mult": 1.15,
+          "board_patience": 1
+        },
+        "sandbox": {
+          "start_budget_mult": 100.0,
+          "ai_dev_mult": 1.0,
+          "board_patience": 999
+        }
+      }
+    }
+  ]
+}

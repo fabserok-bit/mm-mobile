@@ -1,0 +1,130 @@
+{
+  "sponsors": [
+    {
+      "id": "gravelmoth",
+      "name": "Gravelmoth Energy Drinks",
+      "tier": 1,
+      "payment_per_race": 250000,
+      "objective": {
+        "type": "finish_position",
+        "value": 12
+      },
+      "bonus_per_race": 125000,
+      "penalty_per_race": 50000,
+      "min_reputation": 20,
+      "duration_seasons": 1
+    },
+    {
+      "id": "quillfast",
+      "name": "Quillfast Accounting",
+      "tier": 1,
+      "payment_per_race": 300000,
+      "objective": {
+        "type": "both_cars_finish",
+        "value": 1
+      },
+      "bonus_per_race": 150000,
+      "penalty_per_race": 60000,
+      "min_reputation": 15,
+      "duration_seasons": 1
+    },
+    {
+      "id": "orbit_tyrewash",
+      "name": "Orbit Tyre Wash",
+      "tier": 1,
+      "payment_per_race": 200000,
+      "objective": {
+        "type": "finish_position",
+        "value": 15
+      },
+      "bonus_per_race": 100000,
+      "penalty_per_race": 40000,
+      "min_reputation": 10,
+      "duration_seasons": 1
+    },
+    {
+      "id": "north_kettle",
+      "name": "North Kettle Coffee",
+      "tier": 2,
+      "payment_per_race": 600000,
+      "objective": {
+        "type": "finish_position",
+        "value": 10
+      },
+      "bonus_per_race": 300000,
+      "penalty_per_race": 120000,
+      "min_reputation": 35,
+      "duration_seasons": 2
+    },
+    {
+      "id": "lumen_bank",
+      "name": "Lumen Private Bank",
+      "tier": 2,
+      "payment_per_race": 800000,
+      "objective": {
+        "type": "finish_position",
+        "value": 8
+      },
+      "bonus_per_race": 400000,
+      "penalty_per_race": 160000,
+      "min_reputation": 45,
+      "duration_seasons": 2
+    },
+    {
+      "id": "strata_logistics",
+      "name": "Strata Logistics",
+      "tier": 2,
+      "payment_per_race": 700000,
+      "objective": {
+        "type": "beat_rival",
+        "value": 1
+      },
+      "bonus_per_race": 350000,
+      "penalty_per_race": 140000,
+      "min_reputation": 40,
+      "duration_seasons": 2
+    },
+    {
+      "id": "helion_telecom",
+      "name": "Helion Telecom",
+      "tier": 3,
+      "payment_per_race": 1500000,
+      "objective": {
+        "type": "finish_position",
+        "value": 5
+      },
+      "bonus_per_race": 750000,
+      "penalty_per_race": 300000,
+      "min_reputation": 65,
+      "duration_seasons": 2
+    },
+    {
+      "id": "vantor_watches",
+      "name": "Vantor Watches",
+      "tier": 3,
+      "payment_per_race": 1800000,
+      "objective": {
+        "type": "podium",
+        "value": 1
+      },
+      "bonus_per_race": 900000,
+      "penalty_per_race": 360000,
+      "min_reputation": 75,
+      "duration_seasons": 2
+    },
+    {
+      "id": "pellucid_air",
+      "name": "Pellucid Airlines",
+      "tier": 3,
+      "payment_per_race": 2200000,
+      "objective": {
+        "type": "finish_position",
+        "value": 3
+      },
+      "bonus_per_race": 1100000,
+      "penalty_per_race": 440000,
+      "min_reputation": 85,
+      "duration_seasons": 2
+    }
+  ]
+}

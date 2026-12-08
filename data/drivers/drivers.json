@@ -1,0 +1,783 @@
+{
+  "drivers": [
+    {
+      "id": "m_varga",
+      "first_name": "Mateo",
+      "last_name": "Varga",
+      "nationality": "HUN",
+      "birth_year": 1998,
+      "stats": {
+        "pace": 83,
+        "consistency": 89,
+        "wet": 93,
+        "tyre_care": 78,
+        "aggression": 79
+      },
+      "potential": 89,
+      "traits": [
+        "team_player"
+      ],
+      "morale": 64,
+      "marketability": 82,
+      "contract": {
+        "team_id": "aurelian",
+        "role": "race",
+        "salary": 6051600,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "e_lindqvist",
+      "first_name": "Elias",
+      "last_name": "Lindqvist",
+      "nationality": "SWE",
+      "birth_year": 1994,
+      "stats": {
+        "pace": 81,
+        "consistency": 88,
+        "wet": 90,
+        "tyre_care": 71,
+        "aggression": 92
+      },
+      "potential": 82,
+      "traits": [
+        "calm_under_pressure"
+      ],
+      "morale": 66,
+      "marketability": 86,
+      "contract": {
+        "team_id": "aurelian",
+        "role": "race",
+        "salary": 6051600,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "n_okafor",
+      "first_name": "Noor",
+      "last_name": "Okafor",
+      "nationality": "NGA",
+      "birth_year": 2006,
+      "stats": {
+        "pace": 76,
+        "consistency": 81,
+        "wet": 80,
+        "tyre_care": 87,
+        "aggression": 92
+      },
+      "potential": 98,
+      "traits": [
+        "tyre_whisperer"
+      ],
+      "morale": 73,
+      "marketability": 82,
+      "contract": {
+        "team_id": "strand",
+        "role": "race",
+        "salary": 6051600,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "j_brandt",
+      "first_name": "Jonas",
+      "last_name": "Brandt",
+      "nationality": "GER",
+      "birth_year": 1997,
+      "stats": {
+        "pace": 92,
+        "consistency": 77,
+        "wet": 88,
+        "tyre_care": 81,
+        "aggression": 79
+      },
+      "potential": 92,
+      "traits": [
+        "tyre_whisperer"
+      ],
+      "morale": 56,
+      "marketability": 86,
+      "contract": {
+        "team_id": "strand",
+        "role": "race",
+        "salary": 6051600,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "r_mehta",
+      "first_name": "Ravi",
+      "last_name": "Mehta",
+      "nationality": "IND",
+      "birth_year": 1999,
+      "stats": {
+        "pace": 81,
+        "consistency": 69,
+        "wet": 67,
+        "tyre_care": 76,
+        "aggression": 84
+      },
+      "potential": 81,
+      "traits": [
+        "tyre_whisperer",
+        "team_player"
+      ],
+      "morale": 60,
+      "marketability": 72,
+      "contract": {
+        "team_id": "kovac",
+        "role": "race",
+        "salary": 5198400,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "l_duclos",
+      "first_name": "Lucien",
+      "last_name": "Duclos",
+      "nationality": "FRA",
+      "birth_year": 1998,
+      "stats": {
+        "pace": 77,
+        "consistency": 73,
+        "wet": 77,
+        "tyre_care": 74,
+        "aggression": 81
+      },
+      "potential": 79,
+      "traits": [
+        "quick_learner"
+      ],
+      "morale": 64,
+      "marketability": 75,
+      "contract": {
+        "team_id": "kovac",
+        "role": "race",
+        "salary": 5198400,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "t_wisniewski",
+      "first_name": "Tomasz",
+      "last_name": "Wisniewski",
+      "nationality": "POL",
+      "birth_year": 1998,
+      "stats": {
+        "pace": 72,
+        "consistency": 76,
+        "wet": 79,
+        "tyre_care": 65,
+        "aggression": 80
+      },
+      "potential": 79,
+      "traits": [
+        "slow_starter"
+      ],
+      "morale": 75,
+      "marketability": 70,
+      "contract": {
+        "team_id": "blue_harbour",
+        "role": "race",
+        "salary": 5198400,
+        "end_season": 2029
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "k_arakawa",
+      "first_name": "Kenji",
+      "last_name": "Arakawa",
+      "nationality": "JPN",
+      "birth_year": 1994,
+      "stats": {
+        "pace": 65,
+        "consistency": 81,
+        "wet": 65,
+        "tyre_care": 76,
+        "aggression": 77
+      },
+      "potential": 80,
+      "traits": [
+        "pay_driver"
+      ],
+      "morale": 73,
+      "marketability": 84,
+      "contract": {
+        "team_id": "blue_harbour",
+        "role": "race",
+        "salary": 5198400,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "f_hollis",
+      "first_name": "Felix",
+      "last_name": "Hollis",
+      "nationality": "GBR",
+      "birth_year": 2005,
+      "stats": {
+        "pace": 67,
+        "consistency": 67,
+        "wet": 71,
+        "tyre_care": 61,
+        "aggression": 64
+      },
+      "potential": 87,
+      "traits": [
+        "rain_master"
+      ],
+      "morale": 63,
+      "marketability": 58,
+      "contract": {
+        "team_id": "norrland",
+        "role": "race",
+        "salary": 4536900,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "a_petrov",
+      "first_name": "Aleksander",
+      "last_name": "Petrov",
+      "nationality": "BUL",
+      "birth_year": 2004,
+      "stats": {
+        "pace": 67,
+        "consistency": 72,
+        "wet": 72,
+        "tyre_care": 64,
+        "aggression": 79
+      },
+      "potential": 85,
+      "traits": [
+        "pay_driver"
+      ],
+      "morale": 65,
+      "marketability": 64,
+      "contract": {
+        "team_id": "norrland",
+        "role": "race",
+        "salary": 4536900,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "d_ferrante",
+      "first_name": "Dario",
+      "last_name": "Ferrante",
+      "nationality": "ITA",
+      "birth_year": 2002,
+      "stats": {
+        "pace": 74,
+        "consistency": 69,
+        "wet": 70,
+        "tyre_care": 72,
+        "aggression": 79
+      },
+      "potential": 79,
+      "traits": [
+        "calm_under_pressure"
+      ],
+      "morale": 58,
+      "marketability": 63,
+      "contract": {
+        "team_id": "castellan",
+        "role": "race",
+        "salary": 4536900,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "o_nyberg",
+      "first_name": "Oskar",
+      "last_name": "Nyberg",
+      "nationality": "NOR",
+      "birth_year": 2005,
+      "stats": {
+        "pace": 61,
+        "consistency": 77,
+        "wet": 75,
+        "tyre_care": 82,
+        "aggression": 70
+      },
+      "potential": 83,
+      "traits": [
+        "team_player"
+      ],
+      "morale": 75,
+      "marketability": 75,
+      "contract": {
+        "team_id": "castellan",
+        "role": "race",
+        "salary": 4536900,
+        "end_season": 2029
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "i_haddad",
+      "first_name": "Idris",
+      "last_name": "Haddad",
+      "nationality": "LBN",
+      "birth_year": 2006,
+      "stats": {
+        "pace": 70,
+        "consistency": 63,
+        "wet": 67,
+        "tyre_care": 72,
+        "aggression": 78
+      },
+      "potential": 83,
+      "traits": [
+        "fan_favourite",
+        "quick_learner"
+      ],
+      "morale": 64,
+      "marketability": 79,
+      "contract": {
+        "team_id": "pemberton_vale",
+        "role": "race",
+        "salary": 3920400,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "h_renaud",
+      "first_name": "Hugo",
+      "last_name": "Renaud",
+      "nationality": "FRA",
+      "birth_year": 2006,
+      "stats": {
+        "pace": 64,
+        "consistency": 65,
+        "wet": 59,
+        "tyre_care": 75,
+        "aggression": 67
+      },
+      "potential": 79,
+      "traits": [
+        "fan_favourite"
+      ],
+      "morale": 68,
+      "marketability": 60,
+      "contract": {
+        "team_id": "pemberton_vale",
+        "role": "race",
+        "salary": 3920400,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "c_mcallister",
+      "first_name": "Callum",
+      "last_name": "McAllister",
+      "nationality": "SCO",
+      "birth_year": 1998,
+      "stats": {
+        "pace": 69,
+        "consistency": 64,
+        "wet": 85,
+        "tyre_care": 73,
+        "aggression": 67
+      },
+      "potential": 69,
+      "traits": [
+        "late_braker",
+        "fan_favourite"
+      ],
+      "morale": 55,
+      "marketability": 63,
+      "contract": {
+        "team_id": "ironleaf",
+        "role": "race",
+        "salary": 3920400,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "r_cordeiro",
+      "first_name": "Rafael",
+      "last_name": "Cordeiro",
+      "nationality": "BRA",
+      "birth_year": 2001,
+      "stats": {
+        "pace": 68,
+        "consistency": 60,
+        "wet": 68,
+        "tyre_care": 67,
+        "aggression": 57
+      },
+      "potential": 78,
+      "traits": [
+        "pay_driver"
+      ],
+      "morale": 55,
+      "marketability": 70,
+      "contract": {
+        "team_id": "ironleaf",
+        "role": "race",
+        "salary": 3920400,
+        "end_season": 2029
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "s_kallio",
+      "first_name": "Sami",
+      "last_name": "Kallio",
+      "nationality": "FIN",
+      "birth_year": 1996,
+      "stats": {
+        "pace": 49,
+        "consistency": 56,
+        "wet": 61,
+        "tyre_care": 56,
+        "aggression": 68
+      },
+      "potential": 63,
+      "traits": [
+        "tyre_whisperer"
+      ],
+      "morale": 75,
+      "marketability": 63,
+      "contract": {
+        "team_id": "sundial",
+        "role": "race",
+        "salary": 3348900,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "v_strobel",
+      "first_name": "Viktor",
+      "last_name": "Strobel",
+      "nationality": "AUT",
+      "birth_year": 1998,
+      "stats": {
+        "pace": 61,
+        "consistency": 72,
+        "wet": 63,
+        "tyre_care": 65,
+        "aggression": 51
+      },
+      "potential": 65,
+      "traits": [
+        "late_braker",
+        "calm_under_pressure"
+      ],
+      "morale": 55,
+      "marketability": 64,
+      "contract": {
+        "team_id": "sundial",
+        "role": "race",
+        "salary": 3348900,
+        "end_season": 2027
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "l_ashworth",
+      "first_name": "Leon",
+      "last_name": "Ashworth",
+      "nationality": "GBR",
+      "birth_year": 1999,
+      "stats": {
+        "pace": 64,
+        "consistency": 62,
+        "wet": 57,
+        "tyre_care": 60,
+        "aggression": 60
+      },
+      "potential": 70,
+      "traits": [
+        "hothead"
+      ],
+      "morale": 72,
+      "marketability": 70,
+      "contract": {
+        "team_id": "brannigan",
+        "role": "race",
+        "salary": 3348900,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "b_moreau",
+      "first_name": "Bastien",
+      "last_name": "Moreau",
+      "nationality": "BEL",
+      "birth_year": 1993,
+      "stats": {
+        "pace": 48,
+        "consistency": 62,
+        "wet": 66,
+        "tyre_care": 56,
+        "aggression": 55
+      },
+      "potential": 60,
+      "traits": [
+        "team_player",
+        "fan_favourite"
+      ],
+      "morale": 61,
+      "marketability": 50,
+      "contract": {
+        "team_id": "brannigan",
+        "role": "race",
+        "salary": 3348900,
+        "end_season": 2028
+      },
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "e_halvorsen",
+      "first_name": "Emil",
+      "last_name": "Halvorsen",
+      "nationality": "DEN",
+      "birth_year": 1993,
+      "stats": {
+        "pace": 73,
+        "consistency": 52,
+        "wet": 66,
+        "tyre_care": 51,
+        "aggression": 58
+      },
+      "potential": 73,
+      "traits": [
+        "fan_favourite"
+      ],
+      "morale": 66,
+      "marketability": 63,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "a_rao",
+      "first_name": "Arjun",
+      "last_name": "Rao",
+      "nationality": "IND",
+      "birth_year": 2004,
+      "stats": {
+        "pace": 55,
+        "consistency": 65,
+        "wet": 63,
+        "tyre_care": 72,
+        "aggression": 61
+      },
+      "potential": 82,
+      "traits": [
+        "team_player",
+        "fan_favourite"
+      ],
+      "morale": 73,
+      "marketability": 52,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "m_bellandi",
+      "first_name": "Marco",
+      "last_name": "Bellandi",
+      "nationality": "ITA",
+      "birth_year": 1996,
+      "stats": {
+        "pace": 54,
+        "consistency": 66,
+        "wet": 73,
+        "tyre_care": 61,
+        "aggression": 72
+      },
+      "potential": 70,
+      "traits": [
+        "late_braker"
+      ],
+      "morale": 72,
+      "marketability": 62,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "n_torvik",
+      "first_name": "Nils",
+      "last_name": "Torvik",
+      "nationality": "NOR",
+      "birth_year": 2002,
+      "stats": {
+        "pace": 57,
+        "consistency": 60,
+        "wet": 62,
+        "tyre_care": 52,
+        "aggression": 56
+      },
+      "potential": 73,
+      "traits": [
+        "calm_under_pressure"
+      ],
+      "morale": 74,
+      "marketability": 62,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "t_quintero",
+      "first_name": "Theo",
+      "last_name": "Quintero",
+      "nationality": "ARG",
+      "birth_year": 1997,
+      "stats": {
+        "pace": 74,
+        "consistency": 58,
+        "wet": 90,
+        "tyre_care": 67,
+        "aggression": 73
+      },
+      "potential": 74,
+      "traits": [
+        "tyre_whisperer",
+        "team_player"
+      ],
+      "morale": 55,
+      "marketability": 81,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "j_esposito",
+      "first_name": "Joaquin",
+      "last_name": "Esposito",
+      "nationality": "ITA",
+      "birth_year": 1997,
+      "stats": {
+        "pace": 64,
+        "consistency": 62,
+        "wet": 59,
+        "tyre_care": 50,
+        "aggression": 56
+      },
+      "potential": 64,
+      "traits": [
+        "late_braker"
+      ],
+      "morale": 70,
+      "marketability": 46,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "k_tanaka_reid",
+      "first_name": "Kai",
+      "last_name": "Tanaka-Reid",
+      "nationality": "NZL",
+      "birth_year": 1996,
+      "stats": {
+        "pace": 57,
+        "consistency": 63,
+        "wet": 63,
+        "tyre_care": 62,
+        "aggression": 50
+      },
+      "potential": 59,
+      "traits": [
+        "slow_starter"
+      ],
+      "morale": 73,
+      "marketability": 53,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    },
+    {
+      "id": "a_volkov",
+      "first_name": "Anton",
+      "last_name": "Volkov",
+      "nationality": "RUS",
+      "birth_year": 2006,
+      "stats": {
+        "pace": 58,
+        "consistency": 61,
+        "wet": 48,
+        "tyre_care": 57,
+        "aggression": 66
+      },
+      "potential": 70,
+      "traits": [
+        "pay_driver"
+      ],
+      "morale": 72,
+      "marketability": 52,
+      "contract": {},
+      "pre_contract": {},
+      "injury": {},
+      "is_youth": false
+    }
+  ]
+}

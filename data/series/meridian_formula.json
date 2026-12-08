@@ -1,0 +1,96 @@
+{
+  "series": [
+    {
+      "id": "meridian_formula",
+      "name": "Meridian Formula Championship",
+      "short_name": "MFC",
+      "class_type": "single_seater",
+      "first_season": 2027,
+      "calendar": [
+        {
+          "round": 1,
+          "track_id": "qasr_dunes"
+        },
+        {
+          "round": 2,
+          "track_id": "port_calloway"
+        },
+        {
+          "round": 3,
+          "track_id": "valmora_park"
+        },
+        {
+          "round": 4,
+          "track_id": "takara_hills"
+        },
+        {
+          "round": 5,
+          "track_id": "sable_coast"
+        },
+        {
+          "round": 6,
+          "track_id": "kaltbach_ring"
+        },
+        {
+          "round": 7,
+          "track_id": "greyfield_downs"
+        },
+        {
+          "round": 8,
+          "track_id": "lakeshore"
+        },
+        {
+          "round": 9,
+          "track_id": "mirador"
+        },
+        {
+          "round": 10,
+          "track_id": "valmora_park"
+        },
+        {
+          "round": 11,
+          "track_id": "qasr_dunes"
+        }
+      ],
+      "rules": {
+        "points": [
+          25,
+          18,
+          15,
+          12,
+          10,
+          8,
+          6,
+          4,
+          2,
+          1
+        ],
+        "fastest_lap_point": 1,
+        "fastest_lap_requires_top_n": 10,
+        "race_drivers_per_team": 2,
+        "tyre_compounds": [
+          "soft",
+          "medium",
+          "hard",
+          "intermediate",
+          "wet"
+        ],
+        "mandatory_dry_compounds": 2,
+        "refuelling": false,
+        "budget_cap": 0,
+        "prize_money_by_position": [
+          24000000,
+          20000000,
+          17000000,
+          14500000,
+          12500000,
+          10500000,
+          9000000,
+          7500000,
+          6000000,
+          5000000
+        ]
+      }
+    }
+  ]
+}

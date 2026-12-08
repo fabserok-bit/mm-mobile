@@ -1,0 +1,71 @@
+{
+  "part_types": [
+    {
+      "id": "engine",
+      "name": "Engine",
+      "effects": {
+        "straight": 0.6,
+        "acceleration": 0.4
+      },
+      "design_weeks": 6,
+      "base_cost": 3500000,
+      "reliability_weight": 1.3
+    },
+    {
+      "id": "gearbox",
+      "name": "Gearbox",
+      "effects": {
+        "acceleration": 0.6,
+        "straight": 0.1
+      },
+      "design_weeks": 4,
+      "base_cost": 1800000,
+      "reliability_weight": 1.2
+    },
+    {
+      "id": "front_wing",
+      "name": "Front wing",
+      "effects": {
+        "cornering": 0.5,
+        "tyre_care": 0.2
+      },
+      "design_weeks": 3,
+      "base_cost": 1200000,
+      "reliability_weight": 0.7
+    },
+    {
+      "id": "rear_wing",
+      "name": "Rear wing",
+      "effects": {
+        "cornering": 0.4,
+        "straight": -0.1,
+        "braking": 0.1
+      },
+      "design_weeks": 3,
+      "base_cost": 1200000,
+      "reliability_weight": 0.7
+    },
+    {
+      "id": "suspension",
+      "name": "Suspension",
+      "effects": {
+        "cornering": 0.3,
+        "tyre_care": 0.4
+      },
+      "design_weeks": 4,
+      "base_cost": 1500000,
+      "reliability_weight": 0.9
+    },
+    {
+      "id": "brakes",
+      "name": "Brakes",
+      "effects": {
+        "braking": 0.7,
+        "cornering": 0.1
+      },
+      "design_weeks": 3,
+      "base_cost": 1000000,
+      "reliability_weight": 1.0
+    }
+  ]
+}

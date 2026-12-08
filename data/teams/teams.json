@@ -1,0 +1,774 @@
+{
+  "teams": [
+    {
+      "id": "aurelian",
+      "name": "Aurelian Racing",
+      "short_name": "AUR",
+      "series_id": "meridian_formula",
+      "color_primary": "#D4A017",
+      "color_secondary": "#1A1A1A",
+      "tier": 1,
+      "blurb": "Old money, older trophies. Expects to win every year.",
+      "budget": 120000000,
+      "reputation": 90,
+      "hq": {
+        "design": 4,
+        "factory": 4,
+        "simulator": 3
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 75.0,
+          "reliability": 85.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 78.1,
+          "reliability": 90.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 74.8,
+          "reliability": 81.1,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 78.8,
+          "reliability": 85.8,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 80.3,
+          "reliability": 85.7,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 79.8,
+          "reliability": 88.8,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.6,
+        "focus": "balanced"
+      }
+    },
+    {
+      "id": "strand",
+      "name": "Strand Motorworks",
+      "short_name": "STR",
+      "series_id": "meridian_formula",
+      "color_primary": "#C8102E",
+      "color_secondary": "#F2F2F2",
+      "tier": 1,
+      "blurb": "Engine builders who also happen to race.",
+      "budget": 120000000,
+      "reputation": 90,
+      "hq": {
+        "design": 4,
+        "factory": 4,
+        "simulator": 3
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 77.5,
+          "reliability": 78.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 74.6,
+          "reliability": 82.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 74.8,
+          "reliability": 78.2,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 81.1,
+          "reliability": 84.9,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 76.5,
+          "reliability": 83.6,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 76.8,
+          "reliability": 92.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.44,
+        "focus": "aero"
+      }
+    },
+    {
+      "id": "kovac",
+      "name": "Kovac Engineering",
+      "short_name": "KOV",
+      "series_id": "meridian_formula",
+      "color_primary": "#2E5EAA",
+      "color_secondary": "#FFFFFF",
+      "tier": 2,
+      "blurb": "Aero obsessives run by a former wind-tunnel janitor.",
+      "budget": 85000000,
+      "reputation": 75,
+      "hq": {
+        "design": 3,
+        "factory": 3,
+        "simulator": 2
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 74.0,
+          "reliability": 85.2,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 66.6,
+          "reliability": 82.8,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 70.5,
+          "reliability": 82.1,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 69.7,
+          "reliability": 90.3,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 71.6,
+          "reliability": 86.1,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 66.2,
+          "reliability": 88.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.45,
+        "focus": "aero"
+      }
+    },
+    {
+      "id": "blue_harbour",
+      "name": "Blue Harbour Racing",
+      "short_name": "BHR",
+      "series_id": "meridian_formula",
+      "color_primary": "#1B9AAA",
+      "color_secondary": "#0B3C49",
+      "tier": 2,
+      "blurb": "Backed by a shipping fortune and a lot of optimism.",
+      "budget": 85000000,
+      "reputation": 75,
+      "hq": {
+        "design": 3,
+        "factory": 3,
+        "simulator": 2
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 66.7,
+          "reliability": 90.5,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 70.4,
+          "reliability": 90.1,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 69.4,
+          "reliability": 89.2,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 72.9,
+          "reliability": 90.3,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 69.2,
+          "reliability": 85.3,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 72.8,
+          "reliability": 85.9,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.69,
+        "focus": "balanced"
+      }
+    },
+    {
+      "id": "norrland",
+      "name": "Norrland GP",
+      "short_name": "NOR",
+      "series_id": "meridian_formula",
+      "color_primary": "#6A8D73",
+      "color_secondary": "#F4F1DE",
+      "tier": 3,
+      "blurb": "Calm, careful and very good at tyre management.",
+      "budget": 60000000,
+      "reputation": 60,
+      "hq": {
+        "design": 3,
+        "factory": 3,
+        "simulator": 2
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 63.1,
+          "reliability": 78.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 60.8,
+          "reliability": 79.8,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 59.4,
+          "reliability": 87.9,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 66.1,
+          "reliability": 79.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 64.0,
+          "reliability": 84.6,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 62.9,
+          "reliability": 81.2,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.65,
+        "focus": "balanced"
+      }
+    },
+    {
+      "id": "castellan",
+      "name": "Castellan Corse",
+      "short_name": "CAS",
+      "series_id": "meridian_formula",
+      "color_primary": "#8E2C48",
+      "color_secondary": "#E8C547",
+      "tier": 3,
+      "blurb": "Passionate, loud, occasionally brilliant.",
+      "budget": 60000000,
+      "reputation": 60,
+      "hq": {
+        "design": 3,
+        "factory": 3,
+        "simulator": 2
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 64.6,
+          "reliability": 87.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 64.7,
+          "reliability": 91.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 66.8,
+          "reliability": 81.5,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 62.2,
+          "reliability": 92.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 63.4,
+          "reliability": 87.1,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 64.6,
+          "reliability": 89.3,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.46,
+        "focus": "engine"
+      }
+    },
+    {
+      "id": "pemberton_vale",
+      "name": "Pemberton & Vale",
+      "short_name": "P&V",
+      "series_id": "meridian_formula",
+      "color_primary": "#3D405B",
+      "color_secondary": "#E07A5F",
+      "tier": 4,
+      "blurb": "Two founders who have not agreed on anything since 1998.",
+      "budget": 42000000,
+      "reputation": 45,
+      "hq": {
+        "design": 2,
+        "factory": 2,
+        "simulator": 1
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 54.4,
+          "reliability": 81.8,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 52.3,
+          "reliability": 87.2,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 56.8,
+          "reliability": 84.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 56.2,
+          "reliability": 84.9,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 59.4,
+          "reliability": 81.6,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 55.9,
+          "reliability": 85.2,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.63,
+        "focus": "aero"
+      }
+    },
+    {
+      "id": "ironleaf",
+      "name": "Ironleaf Racing",
+      "short_name": "IRL",
+      "series_id": "meridian_formula",
+      "color_primary": "#4F772D",
+      "color_secondary": "#ECF39E",
+      "tier": 4,
+      "blurb": "A small team with a big youth academy.",
+      "budget": 42000000,
+      "reputation": 45,
+      "hq": {
+        "design": 2,
+        "factory": 2,
+        "simulator": 1
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 56.5,
+          "reliability": 90.7,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 58.7,
+          "reliability": 82.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 59.3,
+          "reliability": 79.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 57.5,
+          "reliability": 89.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 56.1,
+          "reliability": 84.3,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 59.7,
+          "reliability": 91.5,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.64,
+        "focus": "aero"
+      }
+    },
+    {
+      "id": "sundial",
+      "name": "Sundial Motorsport",
+      "short_name": "SUN",
+      "series_id": "meridian_formula",
+      "color_primary": "#F28C28",
+      "color_secondary": "#2B2D42",
+      "tier": 5,
+      "blurb": "Always next year. Definitely next year.",
+      "budget": 28000000,
+      "reputation": 30,
+      "hq": {
+        "design": 1,
+        "factory": 1,
+        "simulator": 1
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 53.5,
+          "reliability": 87.1,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 53.2,
+          "reliability": 83.2,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 47.6,
+          "reliability": 90.0,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 47.2,
+          "reliability": 90.8,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 46.7,
+          "reliability": 84.3,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 50.4,
+          "reliability": 89.7,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.54,
+        "focus": "engine"
+      }
+    },
+    {
+      "id": "brannigan",
+      "name": "Brannigan Racing",
+      "short_name": "BRN",
+      "series_id": "meridian_formula",
+      "color_primary": "#7B2CBF",
+      "color_secondary": "#C0C0C0",
+      "tier": 5,
+      "blurb": "Inherited from your uncle Desmond, currently a guest of the state.",
+      "budget": 18000000,
+      "reputation": 20,
+      "hq": {
+        "design": 1,
+        "factory": 1,
+        "simulator": 1
+      },
+      "car": {
+        "engine": {
+          "type": "engine",
+          "name": "Base engine",
+          "performance": 48.0,
+          "reliability": 86.7,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "gearbox": {
+          "type": "gearbox",
+          "name": "Base gearbox",
+          "performance": 52.0,
+          "reliability": 91.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "front_wing": {
+          "type": "front_wing",
+          "name": "Base front wing",
+          "performance": 51.3,
+          "reliability": 86.9,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "rear_wing": {
+          "type": "rear_wing",
+          "name": "Base rear wing",
+          "performance": 47.2,
+          "reliability": 82.4,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "suspension": {
+          "type": "suspension",
+          "name": "Base suspension",
+          "performance": 50.7,
+          "reliability": 88.8,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        },
+        "brakes": {
+          "type": "brakes",
+          "name": "Base brakes",
+          "performance": 53.6,
+          "reliability": 84.9,
+          "wear": 0.0,
+          "legality_risk": 0.0,
+          "generation": 0
+        }
+      },
+      "ai": {
+        "risk": 0.59,
+        "focus": "engine"
+      }
+    }
+  ]
+}

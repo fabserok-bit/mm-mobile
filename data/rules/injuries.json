@@ -1,0 +1,53 @@
+{
+  "rules": [
+    {
+      "id": "injuries",
+      "note": "Chance per driver per race weekend, before crash multipliers. Tiers are mutually exclusive.",
+      "tiers": [
+        {
+          "id": "light",
+          "chance": 0.006,
+          "races_out": [
+            0,
+            0
+          ],
+          "stat_penalty": 5,
+          "penalty_races": [
+            1,
+            2
+          ],
+          "makes_news": false
+        },
+        {
+          "id": "serious",
+          "chance": 0.0012,
+          "races_out": [
+            2,
+            5
+          ],
+          "stat_penalty": 3,
+          "penalty_races": [
+            1,
+            2
+          ],
+          "makes_news": true
+        },
+        {
+          "id": "career_ending",
+          "chance": 0.00015,
+          "races_out": [
+            999,
+            999
+          ],
+          "stat_penalty": 0,
+          "penalty_races": [
+            0,
+            0
+          ],
+          "makes_news": true
+        }
+      ],
+      "crash_multiplier": 12.0
+    }
+  ]
+}

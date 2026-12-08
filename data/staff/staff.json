@@ -1,0 +1,544 @@
+{
+  "staff": [
+    {
+      "id": "s_000",
+      "name": "Greta Holm",
+      "role": "chief_designer",
+      "skill": 77,
+      "salary": 720000,
+      "contract_end": 2028,
+      "team_id": "aurelian"
+    },
+    {
+      "id": "s_001",
+      "name": "Abel Mensah",
+      "role": "race_engineer",
+      "skill": 78,
+      "salary": 720000,
+      "contract_end": 2029,
+      "team_id": "aurelian"
+    },
+    {
+      "id": "s_002",
+      "name": "Priya Nair",
+      "role": "head_of_rnd",
+      "skill": 74,
+      "salary": 720000,
+      "contract_end": 2027,
+      "team_id": "aurelian"
+    },
+    {
+      "id": "s_003",
+      "name": "Lorenzo Gatti",
+      "role": "scout",
+      "skill": 81,
+      "salary": 720000,
+      "contract_end": 2029,
+      "team_id": "aurelian"
+    },
+    {
+      "id": "s_004",
+      "name": "Hana Sato",
+      "role": "pit_crew_chief",
+      "skill": 78,
+      "salary": 720000,
+      "contract_end": 2028,
+      "team_id": "aurelian"
+    },
+    {
+      "id": "s_005",
+      "name": "Duncan Frew",
+      "role": "chief_designer",
+      "skill": 71,
+      "salary": 720000,
+      "contract_end": 2027,
+      "team_id": "strand"
+    },
+    {
+      "id": "s_006",
+      "name": "Marta Ruiz",
+      "role": "race_engineer",
+      "skill": 74,
+      "salary": 720000,
+      "contract_end": 2029,
+      "team_id": "strand"
+    },
+    {
+      "id": "s_007",
+      "name": "Olu Adeyemi",
+      "role": "head_of_rnd",
+      "skill": 67,
+      "salary": 720000,
+      "contract_end": 2029,
+      "team_id": "strand"
+    },
+    {
+      "id": "s_008",
+      "name": "Claire Dubois",
+      "role": "scout",
+      "skill": 88,
+      "salary": 720000,
+      "contract_end": 2029,
+      "team_id": "strand"
+    },
+    {
+      "id": "s_009",
+      "name": "Stefan Brecht",
+      "role": "pit_crew_chief",
+      "skill": 77,
+      "salary": 720000,
+      "contract_end": 2029,
+      "team_id": "strand"
+    },
+    {
+      "id": "s_010",
+      "name": "Aiko Mori",
+      "role": "chief_designer",
+      "skill": 73,
+      "salary": 648000,
+      "contract_end": 2028,
+      "team_id": "kovac"
+    },
+    {
+      "id": "s_011",
+      "name": "Tariq Saleh",
+      "role": "race_engineer",
+      "skill": 77,
+      "salary": 648000,
+      "contract_end": 2027,
+      "team_id": "kovac"
+    },
+    {
+      "id": "s_012",
+      "name": "Beatrix Kohl",
+      "role": "head_of_rnd",
+      "skill": 80,
+      "salary": 648000,
+      "contract_end": 2027,
+      "team_id": "kovac"
+    },
+    {
+      "id": "s_013",
+      "name": "Ruben Silva",
+      "role": "scout",
+      "skill": 67,
+      "salary": 648000,
+      "contract_end": 2028,
+      "team_id": "kovac"
+    },
+    {
+      "id": "s_014",
+      "name": "Ewan Doyle",
+      "role": "pit_crew_chief",
+      "skill": 67,
+      "salary": 648000,
+      "contract_end": 2028,
+      "team_id": "kovac"
+    },
+    {
+      "id": "s_015",
+      "name": "Lena Wolff",
+      "role": "chief_designer",
+      "skill": 70,
+      "salary": 648000,
+      "contract_end": 2029,
+      "team_id": "blue_harbour"
+    },
+    {
+      "id": "s_016",
+      "name": "Farid Karimi",
+      "role": "race_engineer",
+      "skill": 68,
+      "salary": 648000,
+      "contract_end": 2028,
+      "team_id": "blue_harbour"
+    },
+    {
+      "id": "s_017",
+      "name": "Nadia Popescu",
+      "role": "head_of_rnd",
+      "skill": 67,
+      "salary": 648000,
+      "contract_end": 2028,
+      "team_id": "blue_harbour"
+    },
+    {
+      "id": "s_018",
+      "name": "Owen Price",
+      "role": "scout",
+      "skill": 71,
+      "salary": 648000,
+      "contract_end": 2027,
+      "team_id": "blue_harbour"
+    },
+    {
+      "id": "s_019",
+      "name": "Yara Haddad",
+      "role": "pit_crew_chief",
+      "skill": 73,
+      "salary": 648000,
+      "contract_end": 2029,
+      "team_id": "blue_harbour"
+    },
+    {
+      "id": "s_020",
+      "name": "Jun Park",
+      "role": "chief_designer",
+      "skill": 73,
+      "salary": 585000,
+      "contract_end": 2028,
+      "team_id": "norrland"
+    },
+    {
+      "id": "s_021",
+      "name": "Sofia Lindgren",
+      "role": "race_engineer",
+      "skill": 73,
+      "salary": 585000,
+      "contract_end": 2028,
+      "team_id": "norrland"
+    },
+    {
+      "id": "s_022",
+      "name": "Rory Byrne-Hale",
+      "role": "head_of_rnd",
+      "skill": 69,
+      "salary": 585000,
+      "contract_end": 2028,
+      "team_id": "norrland"
+    },
+    {
+      "id": "s_023",
+      "name": "Ivo Marinov",
+      "role": "scout",
+      "skill": 65,
+      "salary": 585000,
+      "contract_end": 2029,
+      "team_id": "norrland"
+    },
+    {
+      "id": "s_024",
+      "name": "Chloe Archer",
+      "role": "pit_crew_chief",
+      "skill": 63,
+      "salary": 585000,
+      "contract_end": 2027,
+      "team_id": "norrland"
+    },
+    {
+      "id": "s_025",
+      "name": "Pedro Alves",
+      "role": "chief_designer",
+      "skill": 73,
+      "salary": 585000,
+      "contract_end": 2029,
+      "team_id": "castellan"
+    },
+    {
+      "id": "s_026",
+      "name": "Mira Jensen",
+      "role": "race_engineer",
+      "skill": 62,
+      "salary": 585000,
+      "contract_end": 2027,
+      "team_id": "castellan"
+    },
+    {
+      "id": "s_027",
+      "name": "Hamid Rahimi",
+      "role": "head_of_rnd",
+      "skill": 58,
+      "salary": 585000,
+      "contract_end": 2027,
+      "team_id": "castellan"
+    },
+    {
+      "id": "s_028",
+      "name": "Tess Calder",
+      "role": "scout",
+      "skill": 73,
+      "salary": 585000,
+      "contract_end": 2028,
+      "team_id": "castellan"
+    },
+    {
+      "id": "s_029",
+      "name": "Viggo Strand",
+      "role": "pit_crew_chief",
+      "skill": 78,
+      "salary": 585000,
+      "contract_end": 2027,
+      "team_id": "castellan"
+    },
+    {
+      "id": "s_030",
+      "name": "Uma Joshi",
+      "role": "chief_designer",
+      "skill": 55,
+      "salary": 522000,
+      "contract_end": 2028,
+      "team_id": "pemberton_vale"
+    },
+    {
+      "id": "s_031",
+      "name": "Nico Ferraro",
+      "role": "race_engineer",
+      "skill": 55,
+      "salary": 522000,
+      "contract_end": 2027,
+      "team_id": "pemberton_vale"
+    },
+    {
+      "id": "s_032",
+      "name": "Elsa Brandt",
+      "role": "head_of_rnd",
+      "skill": 49,
+      "salary": 522000,
+      "contract_end": 2029,
+      "team_id": "pemberton_vale"
+    },
+    {
+      "id": "s_033",
+      "name": "Kwame Boateng",
+      "role": "scout",
+      "skill": 54,
+      "salary": 522000,
+      "contract_end": 2029,
+      "team_id": "pemberton_vale"
+    },
+    {
+      "id": "s_034",
+      "name": "Ilse Vogel",
+      "role": "pit_crew_chief",
+      "skill": 55,
+      "salary": 522000,
+      "contract_end": 2028,
+      "team_id": "pemberton_vale"
+    },
+    {
+      "id": "s_035",
+      "name": "Diego Montes",
+      "role": "chief_designer",
+      "skill": 56,
+      "salary": 522000,
+      "contract_end": 2028,
+      "team_id": "ironleaf"
+    },
+    {
+      "id": "s_036",
+      "name": "Freya Olsen",
+      "role": "race_engineer",
+      "skill": 65,
+      "salary": 522000,
+      "contract_end": 2029,
+      "team_id": "ironleaf"
+    },
+    {
+      "id": "s_037",
+      "name": "Sander Visser",
+      "role": "head_of_rnd",
+      "skill": 60,
+      "salary": 522000,
+      "contract_end": 2027,
+      "team_id": "ironleaf"
+    },
+    {
+      "id": "s_038",
+      "name": "Lucia Romano",
+      "role": "scout",
+      "skill": 71,
+      "salary": 522000,
+      "contract_end": 2029,
+      "team_id": "ironleaf"
+    },
+    {
+      "id": "s_039",
+      "name": "Bram de Wit",
+      "role": "pit_crew_chief",
+      "skill": 57,
+      "salary": 522000,
+      "contract_end": 2029,
+      "team_id": "ironleaf"
+    },
+    {
+      "id": "s_040",
+      "name": "Ada Okoro",
+      "role": "chief_designer",
+      "skill": 46,
+      "salary": 450000,
+      "contract_end": 2029,
+      "team_id": "sundial"
+    },
+    {
+      "id": "s_041",
+      "name": "Hector Lund",
+      "role": "race_engineer",
+      "skill": 54,
+      "salary": 450000,
+      "contract_end": 2028,
+      "team_id": "sundial"
+    },
+    {
+      "id": "s_042",
+      "name": "Wen Li",
+      "role": "head_of_rnd",
+      "skill": 49,
+      "salary": 450000,
+      "contract_end": 2028,
+      "team_id": "sundial"
+    },
+    {
+      "id": "s_043",
+      "name": "Grace Fenwick",
+      "role": "scout",
+      "skill": 62,
+      "salary": 450000,
+      "contract_end": 2027,
+      "team_id": "sundial"
+    },
+    {
+      "id": "s_044",
+      "name": "Oscar Nilsson",
+      "role": "pit_crew_chief",
+      "skill": 48,
+      "salary": 450000,
+      "contract_end": 2028,
+      "team_id": "sundial"
+    },
+    {
+      "id": "s_045",
+      "name": "Maya Kapoor",
+      "role": "chief_designer",
+      "skill": 39,
+      "salary": 378000,
+      "contract_end": 2028,
+      "team_id": "brannigan"
+    },
+    {
+      "id": "s_046",
+      "name": "Jules Fontaine",
+      "role": "race_engineer",
+      "skill": 41,
+      "salary": 378000,
+      "contract_end": 2027,
+      "team_id": "brannigan"
+    },
+    {
+      "id": "s_047",
+      "name": "Petra Novak",
+      "role": "head_of_rnd",
+      "skill": 52,
+      "salary": 378000,
+      "contract_end": 2028,
+      "team_id": "brannigan"
+    },
+    {
+      "id": "s_048",
+      "name": "Rhys Morgan",
+      "role": "scout",
+      "skill": 40,
+      "salary": 378000,
+      "contract_end": 2028,
+      "team_id": "brannigan"
+    },
+    {
+      "id": "s_049",
+      "name": "Ines Correia",
+      "role": "pit_crew_chief",
+      "skill": 53,
+      "salary": 378000,
+      "contract_end": 2028,
+      "team_id": "brannigan"
+    },
+    {
+      "id": "s_050",
+      "name": "Tobias Graf",
+      "role": "chief_designer",
+      "skill": 58,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_051",
+      "name": "Saskia Meyer",
+      "role": "race_engineer",
+      "skill": 82,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_052",
+      "name": "Ali Demir",
+      "role": "head_of_rnd",
+      "skill": 48,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_053",
+      "name": "Ruth Ellery",
+      "role": "scout",
+      "skill": 71,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_054",
+      "name": "Ken Ito",
+      "role": "pit_crew_chief",
+      "skill": 49,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_055",
+      "name": "Vera Lindh",
+      "role": "chief_designer",
+      "skill": 77,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_056",
+      "name": "Matteo Ricci",
+      "role": "race_engineer",
+      "skill": 79,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_057",
+      "name": "Noa Peretz",
+      "role": "head_of_rnd",
+      "skill": 64,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_058",
+      "name": "Iris Bakker",
+      "role": "scout",
+      "skill": 75,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    },
+    {
+      "id": "s_059",
+      "name": "Sean Kelly",
+      "role": "pit_crew_chief",
+      "skill": 50,
+      "salary": 0,
+      "contract_end": 0,
+      "team_id": ""
+    }
+  ]
+}
